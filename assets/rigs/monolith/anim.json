@@ -1,0 +1,32 @@
+{
+  "id": "monolith",
+  "archetype": "quadruped",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 134,
+    "y": 235
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 184,
+      "y": 98,
+      "w": 23,
+      "h": 24
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 209,
+      "y": 123,
+      "w": 24,
+      "h": 16
+    }
+  }
+}

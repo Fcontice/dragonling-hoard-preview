@@ -1,0 +1,32 @@
+{
+  "id": "billow",
+  "archetype": "serpent",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "fps": 30,
+  "loopDurationSec": 1.2,
+  "footAnchor": {
+    "x": 135,
+    "y": 236
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 173,
+      "y": 77,
+      "w": 53,
+      "h": 28
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 196,
+      "y": 98,
+      "w": 21,
+      "h": 16
+    }
+  }
+}
