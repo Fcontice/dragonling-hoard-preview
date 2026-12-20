@@ -1,0 +1,32 @@
+{
+  "id": "gem_dragon",
+  "archetype": "quadruped",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 136,
+    "y": 235
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 175,
+      "y": 86,
+      "w": 25,
+      "h": 26
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 205,
+      "y": 112,
+      "w": 26,
+      "h": 17
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "volcano_dragon",
+  "archetype": "quadruped",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 136,
+    "y": 235
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 191,
+      "y": 114,
+      "w": 21,
+      "h": 23
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 215,
+      "y": 134,
+      "w": 23,
+      "h": 15
+    }
+  }
+}
