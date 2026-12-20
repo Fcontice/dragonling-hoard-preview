@@ -1,0 +1,32 @@
+{
+  "id": "grandma-kelpie",
+  "archetype": "boss",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 9,
+  "rows": 5,
+  "frameCount": 45,
+  "fps": 30,
+  "loopDurationSec": 1.5,
+  "footAnchor": {
+    "x": 128,
+    "y": 232
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 44,
+      "y": 96,
+      "w": 60,
+      "h": 22
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 46,
+      "y": 120,
+      "w": 38,
+      "h": 24
+    }
+  }
+}
