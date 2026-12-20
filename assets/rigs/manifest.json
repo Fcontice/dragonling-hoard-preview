@@ -1,5 +1,5 @@
 {
-  "pack": "wave1-wave2-wave3-sara-pack",
+  "pack": "wave1-wave2-wave3-wave4-sara-pack",
   "version": 1,
   "frameW": 256,
   "frameH": 256,
@@ -1314,6 +1314,518 @@
           "y": 129,
           "w": 25,
           "h": 15
+        }
+      }
+    },
+    "cinderstone_dragon": {
+      "id": "cinderstone_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 139,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 169,
+          "y": 88,
+          "w": 17,
+          "h": 20
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 188,
+          "y": 111,
+          "w": 22,
+          "h": 14
+        }
+      }
+    },
+    "copperleaf_dragon": {
+      "id": "copperleaf_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 107,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 172,
+          "y": 88,
+          "w": 17,
+          "h": 20
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 190,
+          "y": 112,
+          "w": 22,
+          "h": 14
+        }
+      }
+    },
+    "rimegale_wyrm": {
+      "id": "rimegale_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 115,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 168,
+          "y": 78,
+          "w": 16,
+          "h": 19
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 186,
+          "y": 95,
+          "w": 13,
+          "h": 11
+        }
+      }
+    },
+    "stormcurrent_wyrm": {
+      "id": "stormcurrent_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 46,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 186,
+          "y": 101,
+          "w": 17,
+          "h": 21
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 204,
+          "y": 121,
+          "w": 15,
+          "h": 12
+        }
+      }
+    },
+    "blossomtide_wyrm": {
+      "id": "blossomtide_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 117,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 170,
+          "y": 62,
+          "w": 23,
+          "h": 25
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 191,
+          "y": 81,
+          "w": 17,
+          "h": 12
+        }
+      }
+    },
+    "suncrest_dragon": {
+      "id": "suncrest_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 138,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 162,
+          "y": 76,
+          "w": 24,
+          "h": 26
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 186,
+          "y": 98,
+          "w": 24,
+          "h": 14
+        }
+      }
+    },
+    "nightshade_wyrm": {
+      "id": "nightshade_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 75,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 169,
+          "y": 67,
+          "w": 49,
+          "h": 26
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 192,
+          "y": 88,
+          "w": 18,
+          "h": 13
+        }
+      }
+    },
+    "quartzchime_dragon": {
+      "id": "quartzchime_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 113,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 160,
+          "y": 73,
+          "w": 25,
+          "h": 26
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 182,
+          "y": 93,
+          "w": 27,
+          "h": 17
+        }
+      }
+    },
+    "embergrove_dragon": {
+      "id": "embergrove_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 136,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 164,
+          "y": 90,
+          "w": 21,
+          "h": 24
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 181,
+          "y": 109,
+          "w": 26,
+          "h": 20
+        }
+      }
+    },
+    "glacierforge_dragon": {
+      "id": "glacierforge_dragon",
+      "archetype": "quadruped",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 138,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 167,
+          "y": 86,
+          "w": 23,
+          "h": 28
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 185,
+          "y": 109,
+          "w": 29,
+          "h": 20
+        }
+      }
+    },
+    "stormtide_wyrm": {
+      "id": "stormtide_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 130,
+        "y": 230
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 165,
+          "y": 75,
+          "w": 23,
+          "h": 27
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 182,
+          "y": 91,
+          "w": 21,
+          "h": 19
+        }
+      }
+    },
+    "geodecrystal_dragon": {
+      "id": "geodecrystal_dragon",
+      "archetype": "quadruped",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 137,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 167,
+          "y": 80,
+          "w": 23,
+          "h": 28
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 185,
+          "y": 103,
+          "w": 29,
+          "h": 20
+        }
+      }
+    },
+    "dawnwind_wyrm": {
+      "id": "dawnwind_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 128,
+        "y": 235
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 173,
+          "y": 72,
+          "w": 17,
+          "h": 18
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 192,
+          "y": 88,
+          "w": 12,
+          "h": 9
+        }
+      }
+    },
+    "gloamfire_wyrm": {
+      "id": "gloamfire_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 128,
+        "y": 235
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 167,
+          "y": 80,
+          "w": 16,
+          "h": 18
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 185,
+          "y": 96,
+          "w": 12,
+          "h": 9
+        }
+      }
+    },
+    "echocrystal_wyrm": {
+      "id": "echocrystal_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 128,
+        "y": 235
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 170,
+          "y": 76,
+          "w": 17,
+          "h": 18
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 189,
+          "y": 92,
+          "w": 12,
+          "h": 9
+        }
+      }
+    },
+    "moonbloom_wyrm": {
+      "id": "moonbloom_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 128,
+        "y": 235
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 169,
+          "y": 81,
+          "w": 16,
+          "h": 19
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 187,
+          "y": 98,
+          "w": 12,
+          "h": 9
         }
       }
     }
