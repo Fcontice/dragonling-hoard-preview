@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "boulder",
+  "archetype": "wingless_biped",
+  "canvasWidth": 260,
+  "canvasHeight": 260,
+  "footAnchor": {
+    "x": 130,
+    "y": 236
+  },
+  "bodyColor": "#D0A06F",
+  "parts": {
+    "torso": {
+      "file": "torso.png",
+      "pivot": [
+        0.52,
+        0.92
+      ],
+      "attach": [
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "head_idle": {
+      "file": "head_idle.png",
+      "pivot": [
+        0.44,
+        0.84
+      ],
+      "attach": [
+        16,
+        -86
+      ],
+      "scale": 1.0
+    },
+    "head_blink": {
+      "file": "head_blink.png",
+      "pivot": [
+        0.44,
+        0.84
+      ],
+      "attach": [
+        16,
+        -86
+      ],
+      "scale": 1.0
+    },
+    "head_roar": {
+      "file": "head_roar.png",
+      "pivot": [
+        0.44,
+        0.84
+      ],
+      "attach": [
+        16,
+        -86
+      ],
+      "scale": 1.0
+    },
+    "tail": {
+      "file": "tail.png",
+      "pivot": [
+        0.88,
+        0.68
+      ],
+      "attach": [
+        -34,
+        -26
+      ],
+      "scale": 1.0,
+      "idleAmpDeg": 6,
+      "attackAmpDeg": 14,
+      "waveAmpPx": 4
+    },
+    "arm_back": {
+      "file": "arm_back.png",
+      "pivot": [
+        0.44,
+        0.18
+      ],
+      "attach": [
+        32,
+        -54
+      ],
+      "scale": 1.0,
+      "idleAmpDeg": 5,
+      "attackAmpDeg": 32
+    },
+    "arm_front": {
+      "file": "arm_front.png",
+      "pivot": [
+        0.44,
+        0.18
+      ],
+      "attach": [
+        8,
+        -52
+      ],
+      "scale": 1.0,
+      "idleAmpDeg": 7,
+      "attackAmpDeg": 36
+    }
+  },
+  "socketPatches": [
+    {
+      "attach": [
+        8,
+        -50
+      ],
+      "radiusX": 11,
+      "radiusY": 9,
+      "color": "#D0A06F",
+      "alpha": 0.92
+    },
+    {
+      "attach": [
+        10,
+        -86
+      ],
+      "radiusX": 18,
+      "radiusY": 10,
+      "alpha": 0.9,
+      "color": "#D0A06F"
+    }
+  ]
+}

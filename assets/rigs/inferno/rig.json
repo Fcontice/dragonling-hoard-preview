@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "id": "inferno",
+  "archetype": "winged_biped",
+  "canvasWidth": 260,
+  "canvasHeight": 260,
+  "footAnchor": {
+    "x": 130,
+    "y": 236
+  },
+  "bodyColor": "#FF6457",
+  "parts": {
+    "torso": {
+      "file": "torso.png",
+      "pivot": [
+        0.5,
+        0.92
+      ],
+      "attach": [
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "head_idle": {
+      "file": "head_idle.png",
+      "pivot": [
+        0.46,
+        0.85
+      ],
+      "attach": [
+        12,
+        -98
+      ],
+      "scale": 1.0
+    },
+    "head_blink": {
+      "file": "head_blink.png",
+      "pivot": [
+        0.46,
+        0.85
+      ],
+      "attach": [
+        12,
+        -98
+      ],
+      "scale": 1.0
+    },
+    "head_roar": {
+      "file": "head_roar.png",
+      "pivot": [
+        0.46,
+        0.85
+      ],
+      "attach": [
+        12,
+        -98
+      ],
+      "scale": 1.0
+    },
+    "wing_back": {
+      "file": "wing_back.png",
+      "pivot": [
+        0.85,
+        0.72
+      ],
+      "attach": [
+        -8,
+        -94
+      ],
+      "scale": 1.15,
+      "restDeg": 34,
+      "idleFreqHz": 0.48,
+      "idleAmpDeg": 18,
+      "attackFreqHz": 1.25,
+      "attackAmpDeg": 24,
+      "maxDeg": 60,
+      "flexTipLag": 0.4
+    },
+    "wing_front": {
+      "file": "wing_front.png",
+      "pivot": [
+        0.86,
+        0.7
+      ],
+      "attach": [
+        -12,
+        -86
+      ],
+      "scale": 1.18,
+      "restDeg": 34,
+      "idleFreqHz": 0.48,
+      "idleAmpDeg": 18,
+      "attackFreqHz": 1.25,
+      "attackAmpDeg": 24,
+      "maxDeg": 60,
+      "flexTipLag": 0.42
+    },
+    "tail": {
+      "file": "tail.png",
+      "pivot": [
+        0.88,
+        0.78
+      ],
+      "attach": [
+        -32,
+        -30
+      ],
+      "scale": 1.0,
+      "idleAmpDeg": 8,
+      "attackAmpDeg": 16,
+      "waveAmpPx": 6
+    },
+    "arm_back": {
+      "file": "arm_back.png",
+      "pivot": [
+        0.42,
+        0.18
+      ],
+      "attach": [
+        28,
+        -60
+      ],
+      "scale": 1.0,
+      "idleAmpDeg": 6,
+      "attackAmpDeg": 36
+    },
+    "arm_front": {
+      "file": "arm_front.png",
+      "pivot": [
+        0.44,
+        0.18
+      ],
+      "attach": [
+        6,
+        -56
+      ],
+      "scale": 1.0,
+      "idleAmpDeg": 8,
+      "attackAmpDeg": 42
+    }
+  },
+  "socketPatches": [
+    {
+      "attach": [
+        -12,
+        -86
+      ],
+      "radiusX": 14,
+      "radiusY": 11,
+      "color": "#FF6457",
+      "alpha": 0.92
+    },
+    {
+      "attach": [
+        6,
+        -54
+      ],
+      "radiusX": 10,
+      "radiusY": 8,
+      "color": "#FF6457",
+      "alpha": 0.92
+    }
+  ]
+}

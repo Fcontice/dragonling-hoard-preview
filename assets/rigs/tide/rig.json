@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "tide",
+  "archetype": "serpent",
+  "canvasWidth": 260,
+  "canvasHeight": 260,
+  "footAnchor": {
+    "x": 130,
+    "y": 236
+  },
+  "bodyColor": "#75C8FF",
+  "parts": {
+    "torso": {
+      "file": "torso.png",
+      "pivot": [
+        0.55,
+        0.92
+      ],
+      "attach": [
+        24,
+        -22
+      ],
+      "scale": 1.0
+    },
+    "head_idle": {
+      "file": "head_idle.png",
+      "pivot": [
+        0.48,
+        0.86
+      ],
+      "attach": [
+        38,
+        -100
+      ],
+      "scale": 1.0
+    },
+    "head_blink": {
+      "file": "head_blink.png",
+      "pivot": [
+        0.48,
+        0.86
+      ],
+      "attach": [
+        38,
+        -100
+      ],
+      "scale": 1.0
+    },
+    "head_roar": {
+      "file": "head_roar.png",
+      "pivot": [
+        0.48,
+        0.86
+      ],
+      "attach": [
+        38,
+        -100
+      ],
+      "scale": 1.0
+    },
+    "tail": {
+      "file": "tail.png",
+      "pivot": [
+        0.86,
+        0.24
+      ],
+      "attach": [
+        -6,
+        -50
+      ],
+      "scale": 1.0,
+      "idleAmpDeg": 9,
+      "attackAmpDeg": 18,
+      "waveAmpPx": 7
+    },
+    "arm_back": {
+      "file": "arm_back.png",
+      "pivot": [
+        0.45,
+        0.18
+      ],
+      "attach": [
+        48,
+        -62
+      ],
+      "scale": 1.0,
+      "idleAmpDeg": 7,
+      "attackAmpDeg": 34
+    },
+    "arm_front": {
+      "file": "arm_front.png",
+      "pivot": [
+        0.45,
+        0.18
+      ],
+      "attach": [
+        32,
+        -58
+      ],
+      "scale": 1.0,
+      "idleAmpDeg": 9,
+      "attackAmpDeg": 38
+    }
+  },
+  "socketPatches": [
+    {
+      "attach": [
+        32,
+        -56
+      ],
+      "radiusX": 8,
+      "radiusY": 6,
+      "color": "#75C8FF",
+      "alpha": 0.92
+    },
+    {
+      "attach": [
+        -10,
+        -44
+      ],
+      "radiusX": 15,
+      "radiusY": 12,
+      "alpha": 0.94,
+      "color": "#75C8FF"
+    }
+  ]
+}
