@@ -1,0 +1,32 @@
+{
+  "id": "alabaster_dragon",
+  "archetype": "quadruped",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 153,
+    "y": 232
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 174,
+      "y": 80,
+      "w": 25,
+      "h": 27
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 195,
+      "y": 106,
+      "w": 29,
+      "h": 16
+    }
+  }
+}

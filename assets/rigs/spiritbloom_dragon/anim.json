@@ -1,0 +1,32 @@
+{
+  "id": "spiritbloom_dragon",
+  "archetype": "winged",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 103,
+    "y": 232
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 151,
+      "y": 85,
+      "w": 21,
+      "h": 25
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 171,
+      "y": 105,
+      "w": 19,
+      "h": 14
+    }
+  }
+}

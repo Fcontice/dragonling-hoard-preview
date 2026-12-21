@@ -1,0 +1,32 @@
+{
+  "id": "cometwing_drake",
+  "archetype": "winged",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 155,
+    "y": 231
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 177,
+      "y": 80,
+      "w": 23,
+      "h": 25
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 198,
+      "y": 98,
+      "w": 27,
+      "h": 19
+    }
+  }
+}

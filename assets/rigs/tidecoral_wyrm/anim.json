@@ -1,0 +1,32 @@
+{
+  "id": "tidecoral_wyrm",
+  "archetype": "serpent",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "fps": 30,
+  "loopDurationSec": 1.2,
+  "footAnchor": {
+    "x": 147,
+    "y": 231
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 172,
+      "y": 76,
+      "w": 26,
+      "h": 29
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 195,
+      "y": 98,
+      "w": 25,
+      "h": 22
+    }
+  }
+}

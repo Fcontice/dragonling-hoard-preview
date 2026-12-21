@@ -1,0 +1,32 @@
+{
+  "id": "ashfeather_dragon",
+  "archetype": "winged",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 137,
+    "y": 232
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 160,
+      "y": 79,
+      "w": 25,
+      "h": 28
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 182,
+      "y": 106,
+      "w": 29,
+      "h": 15
+    }
+  }
+}

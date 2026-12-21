@@ -1,0 +1,32 @@
+{
+  "id": "rimepetal_wyrm",
+  "archetype": "serpent",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 6,
+  "frameCount": 36,
+  "fps": 30,
+  "loopDurationSec": 1.2,
+  "footAnchor": {
+    "x": 110,
+    "y": 231
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 167,
+      "y": 70,
+      "w": 22,
+      "h": 24
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 182,
+      "y": 85,
+      "w": 23,
+      "h": 19
+    }
+  }
+}

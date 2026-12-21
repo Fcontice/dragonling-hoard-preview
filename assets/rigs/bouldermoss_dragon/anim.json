@@ -1,0 +1,32 @@
+{
+  "id": "bouldermoss_dragon",
+  "archetype": "quadruped",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 126,
+    "y": 231
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 167,
+      "y": 83,
+      "w": 24,
+      "h": 28
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 185,
+      "y": 107,
+      "w": 32,
+      "h": 21
+    }
+  }
+}

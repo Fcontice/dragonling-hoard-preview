@@ -1,0 +1,32 @@
+{
+  "id": "frostfern_dragon",
+  "archetype": "quadruped",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 131,
+    "y": 231
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 167,
+      "y": 90,
+      "w": 27,
+      "h": 30
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 190,
+      "y": 115,
+      "w": 26,
+      "h": 22
+    }
+  }
+}
