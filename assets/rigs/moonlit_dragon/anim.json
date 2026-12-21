@@ -1,0 +1,32 @@
+{
+  "id": "moonlit_dragon",
+  "archetype": "winged",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 108,
+    "y": 232
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 149,
+      "y": 76,
+      "w": 43,
+      "h": 23
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 167,
+      "y": 93,
+      "w": 20,
+      "h": 15
+    }
+  }
+}

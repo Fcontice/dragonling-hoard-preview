@@ -1,5 +1,5 @@
 {
-  "pack": "wave1-wave2-wave3-wave4-sara-pack",
+  "pack": "wave1-wave2-wave3-wave4-wave5-sara-pack",
   "version": 1,
   "frameW": 256,
   "frameH": 256,
@@ -1826,6 +1826,422 @@
           "y": 98,
           "w": 12,
           "h": 9
+        }
+      }
+    },
+    "relicscale_dragon": {
+      "id": "relicscale_dragon",
+      "archetype": "quadruped",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 135,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 168,
+          "y": 85,
+          "w": 24,
+          "h": 27
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 188,
+          "y": 111,
+          "w": 27,
+          "h": 17
+        }
+      }
+    },
+    "runescale_wyrm": {
+      "id": "runescale_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 116,
+        "y": 231
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 193,
+          "y": 145,
+          "w": 43,
+          "h": 22
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 210,
+          "y": 162,
+          "w": 19,
+          "h": 13
+        }
+      }
+    },
+    "starscale_wyrm": {
+      "id": "starscale_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 114,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 165,
+          "y": 77,
+          "w": 20,
+          "h": 20
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 181,
+          "y": 90,
+          "w": 18,
+          "h": 13
+        }
+      }
+    },
+    "moonlit_dragon": {
+      "id": "moonlit_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 108,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 149,
+          "y": 76,
+          "w": 43,
+          "h": 23
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 167,
+          "y": 93,
+          "w": 20,
+          "h": 15
+        }
+      }
+    },
+    "cinderwraith_dragon": {
+      "id": "cinderwraith_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 93,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 174,
+          "y": 95,
+          "w": 26,
+          "h": 28
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 195,
+          "y": 116,
+          "w": 24,
+          "h": 18
+        }
+      }
+    },
+    "ashenward_dragon": {
+      "id": "ashenward_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 130,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 160,
+          "y": 79,
+          "w": 24,
+          "h": 27
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 178,
+          "y": 102,
+          "w": 27,
+          "h": 20
+        }
+      }
+    },
+    "nebulascale_wyrm": {
+      "id": "nebulascale_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 108,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 153,
+          "y": 75,
+          "w": 21,
+          "h": 28
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 170,
+          "y": 93,
+          "w": 19,
+          "h": 14
+        }
+      }
+    },
+    "voidscale_dragon": {
+      "id": "voidscale_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 137,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 166,
+          "y": 79,
+          "w": 25,
+          "h": 28
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 188,
+          "y": 105,
+          "w": 27,
+          "h": 18
+        }
+      }
+    },
+    "chronoscale_wyrm": {
+      "id": "chronoscale_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 130,
+        "y": 230
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 161,
+          "y": 72,
+          "w": 25,
+          "h": 28
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 181,
+          "y": 91,
+          "w": 20,
+          "h": 14
+        }
+      }
+    },
+    "dreamweaver_dragon": {
+      "id": "dreamweaver_dragon",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 137,
+        "y": 232
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 162,
+          "y": 75,
+          "w": 26,
+          "h": 29
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 186,
+          "y": 100,
+          "w": 27,
+          "h": 17
+        }
+      }
+    },
+    "polarveil_wyrm": {
+      "id": "polarveil_wyrm",
+      "archetype": "serpent",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 6,
+      "frameCount": 36,
+      "fps": 30,
+      "loopDurationSec": 1.2,
+      "footAnchor": {
+        "x": 130,
+        "y": 230
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 165,
+          "y": 75,
+          "w": 24,
+          "h": 27
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 184,
+          "y": 91,
+          "w": 19,
+          "h": 15
+        }
+      }
+    },
+    "astralis-hatchling": {
+      "id": "astralis-hatchling",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 130,
+        "y": 234
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 72,
+          "y": 97,
+          "w": 29,
+          "h": 35
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 47,
+          "y": 127,
+          "w": 29,
+          "h": 22
+        }
+      }
+    },
+    "astralis-adult": {
+      "id": "astralis-adult",
+      "archetype": "winged",
+      "sheet": "sheet.png",
+      "frameW": 256,
+      "frameH": 256,
+      "cols": 6,
+      "rows": 5,
+      "frameCount": 30,
+      "fps": 30,
+      "loopDurationSec": 1.0,
+      "footAnchor": {
+        "x": 115,
+        "y": 234
+      },
+      "overlays": {
+        "blink": {
+          "file": "blink.png",
+          "x": 62,
+          "y": 83,
+          "w": 27,
+          "h": 31
+        },
+        "roar": {
+          "file": "roar.png",
+          "x": 39,
+          "y": 109,
+          "w": 28,
+          "h": 20
         }
       }
     }

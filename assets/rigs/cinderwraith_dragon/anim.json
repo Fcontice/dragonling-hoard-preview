@@ -1,0 +1,32 @@
+{
+  "id": "cinderwraith_dragon",
+  "archetype": "winged",
+  "sheet": "sheet.png",
+  "frameW": 256,
+  "frameH": 256,
+  "cols": 6,
+  "rows": 5,
+  "frameCount": 30,
+  "fps": 30,
+  "loopDurationSec": 1.0,
+  "footAnchor": {
+    "x": 93,
+    "y": 232
+  },
+  "overlays": {
+    "blink": {
+      "file": "blink.png",
+      "x": 174,
+      "y": 95,
+      "w": 26,
+      "h": 28
+    },
+    "roar": {
+      "file": "roar.png",
+      "x": 195,
+      "y": 116,
+      "w": 24,
+      "h": 18
+    }
+  }
+}
