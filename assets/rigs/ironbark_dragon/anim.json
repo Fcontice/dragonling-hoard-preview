@@ -10,23 +10,23 @@
   "fps": 30,
   "loopDurationSec": 1.0,
   "footAnchor": {
-    "x": 130,
+    "x": 93,
     "y": 231
   },
   "overlays": {
     "blink": {
       "file": "blink.png",
-      "x": 168,
-      "y": 83,
-      "w": 24,
+      "x": 138,
+      "y": 64,
+      "w": 57,
       "h": 28
     },
     "roar": {
       "file": "roar.png",
-      "x": 185,
-      "y": 108,
-      "w": 32,
-      "h": 21
+      "x": 159,
+      "y": 92,
+      "w": 30,
+      "h": 16
     }
   }
 }
